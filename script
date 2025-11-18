@@ -1,0 +1,2 @@
+wait(0.1)
+loadstring(game:HttpGet("https://gist.githubusercontent.com/OmarBinLadek/e8224cc7ed5faae9767235b3a978ed44/raw/569ca6b703826253068f015bbe465a1093f8cda9/usethisautokraken.lua"))()
